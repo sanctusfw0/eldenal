@@ -8,6 +8,7 @@ import ProductGrid from "./components/ProductGrid";
 import ProductModal from "./components/ProductModal";
 import LoginModal from "./components/LoginModal";
 import ContactModal from "./components/ContactModal";
+import Footer from "./components/Footer";
 import { products, users } from "./data/mock";
 import { Toaster } from "./components/ui/toaster";
 import { useToast } from "./hooks/use-toast";
@@ -139,6 +140,7 @@ const Home = () => {
         />
       )}
 
+      <Footer />
       <Toaster />
     </div>
   );
